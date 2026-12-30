@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovaStore | Discover Better Living</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement">
+        <p>WELCOME TO NOVASTORE — DISCOVER SOMETHING EXTRAORDINARY</p>
+        <span>Free shipping on orders over $100</span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a href="#home" class="brand">
+            NOVA<span>STORE.</span>
+            <small>CURATED FOR YOU</small>
+        </a>
+
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Shop</a>
+            <a href="#arrivals">New Arrivals</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="accountBtn" aria-label="Account">♙</button>
+            <button id="cartBtn" aria-label="Shopping cart">
+                ♧ <span id="cartCount">0</span>
+            </button>
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-copy">
+                <span class="hero-tag">THE NOVA COLLECTION · 2026</span>
+
+                <h1>Elevate Your<br>Everyday <em>Living.</em></h1>
+
+                <p>
+                    Thoughtfully selected essentials, modern technology
+                    and timeless style — all in one place.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#products" class="button-primary">
+                        Explore Collection <span>↗</span>
+                    </a>
+
+                    <a href="#categories" class="button-link">
+                        Discover More
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>✦</span>
+                    Quality finds. Exceptional experiences.
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image">
+                    <div class="hero-image-overlay">
+                        <span>THE EDIT</span>
+                        <strong>Designed for<br>modern living.</strong>
+                    </div>
+                </div>
+
+                <div class="floating-note">
+                    <span>✦</span>
+                    <div>
+                        <strong>Curated Collection</strong>
+                        <small>Made for your lifestyle</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- TRUST STRIP -->
+        <section class="trust-strip">
+            <div><span>✧</span> Carefully Curated Products</div>
+            <div><span>◇</span> Secure Shopping</div>
+            <div><span>↗</span> Easy Ordering</div>
+            <div><span>✦</span> Customer First</div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="category-section" id="categories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">EXPLORE OUR WORLD</span>
+                    <h2>Shop by <em>Category</em></h2>
+                </div>
+
+                <p>
+                    Find the things you love, thoughtfully
+                    brought together for you.
+                </p>
+            </div>
+
+            <div class="category-grid">
+
+                <a href="#products" class="category-card category-electronics">
+                    <span class="category-number">01 / TECHNOLOGY</span>
+                    <div>
+                        <h3>Electronics</h3>
+                        <span>Explore Collection ↗</span>
+                    </div>
+                </a>
+
+                <a href="#products" class="category-card category-fashion">
+                    <span class="category-number">02 / PERSONAL STYLE</span>
+                    <div>
+                        <h3>Fashion</h3>
+                        <span>Explore Collection ↗</span>
+                    </div>
+                </a>
+
+                <a href="#products" class="category-card category-accessories">
+                    <span class="category-number">03 / THE DETAILS</span>
+                    <div>
+                        <h3>Accessories</h3>
+                        <span>Explore Collection ↗</span>
+                    </div>
+                </a>
+
+                <a href="#products" class="category-card category-living">
+                    <span class="category-number">04 / YOUR SPACE</span>
+                    <div>
+                        <h3>Home & Living</h3>
+                        <span>Explore Collection ↗</span>
+                    </div>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="products-section" id="products">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">THE NOVA SELECTION</span>
+                    <h2>Discover Our <em>Collection</em></h2>
+                </div>
+
+                <p>
+                    Everyday favourites and standout essentials
+                    selected with you in mind.
+                </p>
+            </div>
+
+            <div class="product-toolbar">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">
+                        All Products
+                    </button>
+                    <button class="filter-btn" data-category="electronics">
+                        Electronics
+                    </button>
+                    <button class="filter-btn" data-category="fashion">
+                        Fashion
+                    </button>
+                    <button class="filter-btn" data-category="accessories">
+                        Accessories
+                    </button>
+                    <button class="filter-btn" data-category="home">
+                        Home & Living
+                    </button>
+                </div>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search collection..."
+                    aria-label="Search products"
+                >
+            </div>
+
+            <div id="productGrid" class="product-grid">
+                <p class="loading">Discovering the collection...</p>
+            </div>
+
+        </section>
+
+        <!-- PROMOTIONAL BANNER -->
+        <section class="editorial-banner" id="arrivals">
+            <div class="editorial-copy">
+                <span class="section-label">A FRESH PERSPECTIVE</span>
+                <h2>Make Space for<br><em>Something New.</em></h2>
+                <p>
+                    Explore thoughtfully selected products
+                    that bring more to your everyday life.
+                </p>
+                <a href="#products" class="button-primary">
+                    Shop the Collection ↗
+                </a>
+            </div>
+
+            <div class="editorial-decoration">
+                <span>N</span>
+                <small>NOVA / 2026</small>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <div>
+                <span class="section-label">THE NOVASTORE STORY</span>
+                <h2>More than shopping.<br><em>A better experience.</em></h2>
+            </div>
+
+            <p>
+                NovaStore brings together modern essentials,
+                useful technology and everyday style in one
+                convenient destination. Our goal is to make
+                discovering and shopping for your favourites
+                simple and enjoyable.
+            </p>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter">
+            <span class="section-label">STAY IN THE LOOP</span>
+            <h2>Good things are <em>on the way.</em></h2>
+            <p>
+                Stay connected for collection updates and
+                exciting store announcements.
+            </p>
+
+            <a href="#products" class="button-primary">
+                Explore NovaStore ↗
+            </a>
+        </section>
+
+        <!-- ORDER HISTORY -->
+        <section class="orders-section" id="orders">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">YOUR SHOPPING JOURNEY</span>
+                    <h2>My <em>Orders</em></h2>
+                </div>
+            </div>
+
+            <div id="ordersList">
+                <p>Login to view your orders.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ACCOUNT PANEL -->
+    <section class="account-section" id="accountSection">
+        <div class="account-card">
+            <button id="closeAccount" class="close-btn">×</button>
+
+            <span class="section-label">NOVASTORE ACCOUNT</span>
+            <h2 id="accountTitle">Welcome Back</h2>
+            <p id="accountDescription">Login to continue shopping.</p>
+
+            <form id="authForm">
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Your Name"
+                    hidden
+                >
+
+                <input
+                    type="email"
+                    id="emailInput"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="passwordInput"
+                    placeholder="Password (minimum 8 characters)"
+                    required
+                >
+
+                <button type="submit" class="button-primary" id="authSubmit">
+                    Login
+                </button>
+            </form>
+
+            <p id="authMessage"></p>
+
+            <button id="toggleAuth" class="text-btn">
+                Create a new account
+            </button>
+
+            <button id="logoutBtn" class="text-btn" hidden>
+                Logout
+            </button>
+        </div>
+    </section>
+
+    <!-- CART PANEL -->
+    <section class="cart-section" id="cartSection">
+        <div class="cart-card">
+            <button id="closeCart" class="close-btn">×</button>
+
+            <span class="section-label">YOUR SELECTION</span>
+            <h2>Your Shopping Bag</h2>
+
+            <div id="cartItems">
+                <p>Your cart is empty.</p>
+            </div>
+
+            <div class="cart-total">
+                <strong>Subtotal</strong>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+
+            <button id="checkoutBtn" class="button-primary">
+                Proceed to Checkout ↗
+            </button>
+
+            <p id="cartMessage"></p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#home" class="brand">
+                    NOVA<span>STORE.</span>
+                </a>
+
+                <p>
+                    Discover better living through
+                    thoughtfully selected essentials.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <strong>Explore</strong>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#products">Shop</a>
+            </div>
+
+            <div class="footer-links">
+                <strong>Customer Care</strong>
+                <a href="#orders">My Orders</a>
+                <a href="#about">About Us</a>
+                <a href="#products">Our Collection</a>
+            </div>
+
+            <div class="footer-links">
+                <strong>Account</strong>
+                <button id="footerAccountBtn">My Account</button>
+                <button id="footerCartBtn">Shopping Bag</button>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 NovaStore. All rights reserved.</p>
+            <p>Thoughtfully selected. Simply enjoyed.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
